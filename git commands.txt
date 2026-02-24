@@ -1,0 +1,43 @@
+git commands 
+
+
+1.git init - It will initialize or re-initialize the git repository
+
+2.git status - Displays the status of files or folder in git repository
+
+3.git add <filename>, git add . - adds the files into local repository
+
+4.git rm --cached <filename> - It will remove the files from staging environment to the working environment
+
+5.git restore <filename> - If the file is modified in the working directory and it is different from staging environment
+
+6.git rm --cached * -r - It will move the files from staging to working recursively (if there are files in subfolder they will also moved to working).
+
+7.git add -A - It will also move all files along with the folders in the staging
+
+8.git rm --chaced * -f -r - It will forcefully move the file from staging to working
+
+9.git config --list - Displays all the git configuration set parameters
+
+10.git config user.name "<username>"
+
+11. git config user.email "<user-mail>"
+
+12.git log - It will show the commmitted history
+
+13.git diff = it will show the difference between the git lates commited repository and the working directory file,
+in case they are not same
+
+14.git diff <commit_id> - It will show the difference of files between latest commit version and the version you want to compare
+
+15.git diff --stages - it will show the difference between latest commited version and the files in staging environment
+
+16.git show - it will show the idfference between latest and previous commit version
+
+17.git reset <commit_id> - it is soft reset it will reset the master branch to that given commit version
+without any changes to the working directory file
+
+18.git reset <commit_id> --hard - it will reset the master branch to that given commite version, 
+it will also change the files as per the commited version file in the working directory
+
+git commit "add text" 
